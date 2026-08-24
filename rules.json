@@ -1,0 +1,50 @@
+{
+    "rules": [
+        {
+            "name": "Approve Rule",
+            "conditions": [
+                {
+                    "field": "amount",
+                    "operator": ">",
+                    "value": 0.0
+                },
+                {
+                    "field": "amount",
+                    "operator": "<=",
+                    "value": 3000.0
+                }
+            ],
+            "decision": "APPROVE",
+            "reason": "Approve claims if amount is above $0 and at most $3000"
+        },
+        {
+            "name": "Escalate Rule",
+            "conditions": [
+                {
+                    "field": "amount",
+                    "operator": ">",
+                    "value": 3000.0
+                },
+                {
+                    "field": "amount",
+                    "operator": "<=",
+                    "value": 5000.0
+                }
+            ],
+            "decision": "ESCALATE",
+            "reason": "Escalate claims if amount is above $3000 and at most $5000"
+        },
+        {
+            "name": "Reject Rule",
+            "conditions": [
+                {
+                    "field": "amount",
+                    "operator": ">",
+                    "value": 5000.0
+                }
+            ],
+            "decision": "REJECT",
+            "reason": "Reject claims if amount is above $5000"
+        }
+    ]
+}

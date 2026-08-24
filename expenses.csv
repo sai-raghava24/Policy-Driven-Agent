@@ -1,0 +1,15 @@
+claim_id,employee,department,expense_type,amount
+E001,John,Sales,Travel,350
+E002,Sarah,Engineering,Equipment,2500
+E003,Mike,Sales,Software,6500
+E004,David,Marketing,Travel,450
+E005,Anita,Engineering,Software,800
+E006,Ravi,Sales,Meals,150
+E007,Priya,HR,Training,1200
+E008,Arjun,Engineering,Equipment,4500
+E009,TestUser,Engineering,Equipment,6000
+E010,TestExact,Sales,Travel,5000
+E011,TestZero,Sales,Travel,0
+E012,TestNegative,Sales,Travel,-100
+E013,TestUnknown,Unknown,Travel,300
+E014,TestMarketing,Marketing,Travel,1500
